@@ -1,0 +1,80 @@
+body {
+  background: linear-gradient(135deg, #ffb6e6, #d9b3ff);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  margin: 0;
+  font-family: 'Comic Sans MS', cursive;
+}
+
+#game {
+  width: 420px;
+  height: 320px;
+  background: #fff0fa;
+  border-radius: 20px;
+  position: relative;
+  overflow: hidden;
+  box-shadow: 0 0 20px rgba(0,0,0,0.15);
+}
+
+#letterBox {
+  position: absolute;
+  top: 10px;
+  width: 100%;
+  text-align: center;
+  padding: 8px;
+}
+
+#letterText {
+  font-size: 16px;
+  color: #6a0572;
+  min-height: 40px;
+}
+
+#kuromi {
+  width: 64px;
+  height: 64px;
+  background-image: url("assets/kuromi.png");
+  background-size: 256px 64px;
+  position: absolute;
+  bottom: 10px;
+  left: 178px;
+}
+
+.heart {
+  position: absolute;
+  font-size: 22px;
+  animation: fall 3s linear forwards;
+}
+
+.sparkle {
+  position: absolute;
+  font-size: 18px;
+  animation: sparkle 0.6s ease-out forwards;
+}
+
+#scoreboard {
+  position: absolute;
+  bottom: 10px;
+  left: 10px;
+  font-weight: bold;
+  color: #ff4d6d;
+}
+
+#instructions {
+  position: absolute;
+  bottom: 10px;
+  right: 10px;
+  font-size: 12px;
+  color: #555;
+}
+
+@keyframes fall {
+  to { transform: translateY(260px); }
+}
+
+@keyframes sparkle {
+  from { transform: scale(0); opacity: 1; }
+  to { transform: scale(1.5); opacity: 0; }
+}
